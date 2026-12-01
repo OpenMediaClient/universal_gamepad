@@ -6,10 +6,10 @@ Pod::Spec.new do |s|
   Cross-platform Flutter plugin providing unified gamepad input using the
   GameController framework on macOS.
                        DESC
-  s.homepage         = 'https://github.com/PlezyOrg/universal_gamepad'
+  s.homepage         = 'https://github.com/OpenMediaClient/universal_gamepad'
   s.license          = { :type => 'MIT', :file => '../LICENSE' }
   s.author           = { 'gamepad' => 'dev@gamepads-plus.dev' }
-  s.source           = { :http => 'https://github.com/PlezyOrg/universal_gamepad' }
+  s.source           = { :http => 'https://github.com/OpenMediaClient/universal_gamepad' }
 
   s.platform         = :osx, '11.0'
   s.osx.deployment_target = '11.0'
